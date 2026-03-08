@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para mi amor</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+color:white;
+text-align:center;
+padding:20px;
+overflow:hidden;
+}
+
+h1{
+font-size:32px;
+}
+
+p{
+font-size:18px;
+line-height:1.5;
+}
+
+img{
+width:80%;
+max-width:250px;
+border-radius:20px;
+margin:20px 0;
+}
+
+button{
+width:80%;
+max-width:250px;
+padding:15px;
+font-size:18px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+cursor:pointer;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.corazon{
+position:fixed;
+top:-10px;
+font-size:24px;
+animation:caer 5s linear infinite;
+}
+
+@keyframes caer{
+0%{
+transform:translateY(-10px);
+opacity:1;
+}
+100%{
+transform:translateY(100vh);
+opacity:0;
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>𝑷𝑨𝑹𝑨 𝑳𝑨 𝑴𝑼𝑱𝑬𝑹 𝑸𝑼𝑬 𝑨𝑴𝑶💗</h1>
+
+<img src="amor.jpg">
+
+<p>
+"𝑨 𝒍𝒂 𝒎𝒖𝒋𝒆𝒓 𝒒𝒖𝒆 𝒍𝒆 𝒑𝒐𝒏𝒆 𝒎𝒂𝒈𝒊𝒂 𝒂 𝒎𝒊 𝒗𝒊𝒅𝒂 𝒕𝒐𝒅𝒐𝒔 𝒍𝒐𝒔 𝒅í𝒂𝒔 𝒉𝒐𝒚 𝒒𝒖𝒊𝒆𝒓𝒐 𝒓𝒆𝒄𝒐𝒓𝒅𝒂𝒓𝒕𝒆 𝒍𝒐 𝒆𝒔𝒑𝒆𝒄𝒊𝒂𝒍 𝒒𝒖𝒆 𝒆𝒓𝒆𝒔, 𝑮𝒓𝒂𝒄𝒊𝒂𝒔 𝒑𝒐𝒓 𝒆𝒔𝒕𝒂𝒓 𝒆𝒏 𝒎𝒊 𝒗𝒊𝒅𝒂. ¡𝑭𝒆𝒍𝒊𝒛 𝒅í𝒂 𝒅𝒆 𝒍𝒂 𝒎𝒖𝒋𝒆𝒓 𝒂𝒎𝒐𝒓, 𝒕𝒆 𝒂𝒎𝒐𝒐𝒐𝒐𝒐𝒐!" 💗
+</p>
+
+<a href="https://vt.tiktok.com/ZSuYjjk9K/" target="_blank">
+<button> A:clik si me quieres</button>
+</a>
+<a href="https://vt.tiktok.com/ZSuYj4ThL/" target="_blank">
+<button> B:click si me amas</button>
+</a>
+<a href="https://vt.tiktok.com/ZSuYrn6WQ/" target="_blank">
+<button> C:videito</button>
+</a>
+
+<script>
+
+setInterval(function(){
+
+let corazon = document.createElement("div");
+
+corazon.className = "corazon";
+
+corazon.innerHTML = "💗";
+
+corazon.style.left = Math.random()*100 + "vw";
+
+document.body.appendChild(corazon);
+
+setTimeout(function(){
+corazon.remove();
+},5000);
+
+},400);
+
+</script>
+
+</body>
